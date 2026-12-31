@@ -1,0 +1,143 @@
+/* =================================
+   MOBILE RESPONSIVENESS
+================================= */
+
+@media (max-width: 768px) {
+
+  .section {
+    padding: 65px 22px;
+  }
+
+  h1 {
+    font-size: clamp(42px, 12vw, 64px);
+  }
+
+  h2 {
+    font-size: clamp(30px, 8vw, 42px);
+  }
+
+  /* Hero section */
+  .hero {
+    min-height: auto;
+    padding-top: 100px;
+    padding-bottom: 90px;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-art {
+    transform: scale(0.8);
+    margin: 10px auto;
+  }
+
+  /* Navigation */
+  .nav {
+    padding: 15px 20px;
+  }
+
+  .nav-links.show {
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* Countdown */
+  .countdown-card {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .countdown-card > div {
+    flex: 1 1 40%;
+    text-align: center;
+  }
+
+  /* Gallery */
+  .gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+  }
+
+  .photo-card {
+    width: 100%;
+  }
+
+  .photo-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+  }
+
+  /* Timeline */
+  .timeline {
+    padding-left: 15px;
+  }
+
+  /* Surprises */
+  .surprise-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .surprise-card {
+    width: 100%;
+    min-height: 150px;
+  }
+
+  /* Special places */
+  .place-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .place-item a {
+    display: inline-block;
+    padding: 10px 14px;
+  }
+
+  /* Letter */
+  .letter-shell {
+    padding: 25px 20px;
+  }
+
+  /* Footer */
+  .footer {
+    padding: 55px 20px;
+    text-align: center;
+  }
+}
+
+/* Smaller mobile screens */
+@media (max-width: 480px) {
+
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .photo-card img {
+    height: 250px;
+  }
+
+  .countdown-card {
+    flex-direction: column;
+  }
+
+  .countdown-divider {
+    display: none;
+  }
+
+  .hero-art {
+    transform: scale(0.68);
+    margin-top: -20px;
+    margin-bottom: -30px;
+  }
+
+  .primary-btn,
+  .text-btn {
+    max-width: 100%;
+  }
+
+  .surprise-reveal {
+    padding: 20px 15px;
+    font-size: 14px;
+  }
+}
